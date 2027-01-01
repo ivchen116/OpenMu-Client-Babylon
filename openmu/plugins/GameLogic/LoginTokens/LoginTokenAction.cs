@@ -88,11 +88,7 @@ public class LoginTokenAction
             catch (Exception ex)
             {
                 player.Logger.LogError(ex, "Failed to finish login for [{Username}].", username);
-                if (player.GameContext is IGameServerContext gameServerContext)
-                {
-                    await gameServerContext.LoginServer.LogOffAsync(username, gameServerContext.Id).ConfigureAwait(false);
-                }
-
+                await ReleaseLoginServerRegistrationAsync(player).ConfigureAwait(false);
                 await ShowAsync(player, LoginResult.ConnectionError).ConfigureAwait(false);
             }
         }
@@ -103,6 +99,18 @@ public class LoginTokenAction
 
     private static ValueTask ShowAsync(Player player, LoginResult result)
         => player.InvokeViewPlugInAsync<IShowLoginResultPlugIn>(p => p.ShowLoginResultAsync(result));
+
+    /// <summary><c>LoginAction.ReleaseLoginServerRegistrationAsync</c>: logs off the registration this login made.</summary>
+    private static async ValueTask ReleaseLoginServerRegistrationAsync(Player player)
+    {
+        if (player.ReleaseLoginServerRegistration() is not { } loginName
+            || player.GameContext is not IGameServerContext gameServerContext)
+        {
+            return;
+        }
+
+        await gameServerContext.LoginServer.LogOffAsync(loginName, gameServerContext.Id).ConfigureAwait(false);
+    }
 
     /// <summary><c>LoginAction.ValidateAccountStateAsync</c>.</summary>
     private static async ValueTask<bool> ValidateAccountStateAsync(Player player, AccountState state)
@@ -187,6 +195,7 @@ public class LoginTokenAction
                     }
 
                     loggedIn = true;
+                    player.SetLoginServerRegistration(username);
                 }
 
                 account = await HandleOfflineSessionHandoverAsync(player, username).ConfigureAwait(false);
@@ -211,6 +220,7 @@ public class LoginTokenAction
                     }
 
                     loggedIn = true;
+                    player.SetLoginServerRegistration(username);
                 }
             }
 
@@ -218,7 +228,7 @@ public class LoginTokenAction
             {
                 if (loggedIn)
                 {
-                    await gameServerContext.LoginServer.LogOffAsync(username, gameServerContext.Id).ConfigureAwait(false);
+                    await ReleaseLoginServerRegistrationAsync(player).ConfigureAwait(false);
                 }
 
                 if (account is not null)
@@ -235,6 +245,7 @@ public class LoginTokenAction
         catch (Exception ex)
         {
             player.Logger.LogError(ex, "Unexpected error during login through login server.");
+            await ReleaseLoginServerRegistrationAsync(player).ConfigureAwait(false);
             await ShowAsync(player, LoginResult.ConnectionError).ConfigureAwait(false);
             return (false, null);
         }

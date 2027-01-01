@@ -10,6 +10,12 @@ COPY plugins/ ./
 RUN dotnet publish MuPlugins.csproj -c Release -o /out -p:OpenMuDir=/openmu
 
 FROM ${OPENMU_IMAGE}
+# The Alpine base only ships English ICU data, so .NET sees just en/en-US cultures and
+# account languages like "zh" never resolve (LocalizedString translations stay English).
+# icu-data-full brings the full culture list.
+USER root
+RUN apk add --no-cache icu-data-full
+USER 1000
 COPY --from=build /out/MUnique.OpenMU.MuPlugins.dll /out/Serilog.Formatting.Compact.dll /app/plugins/
 COPY appsettings.Production.json /app/
 ENV DOTNET_STARTUP_HOOKS=/app/plugins/MUnique.OpenMU.MuPlugins.dll
