@@ -145,6 +145,8 @@ public sealed class AddChineseZhCnTranslationsUpdatePlugIn : UpdatePlugInBase
         ("Kanturu Refinery Tower entrance is open and closes in {0} minute(s).", "提炼之塔入口已开启，将在 {0} 分钟后关闭。"),
         ("Kanturu Refinery Tower entrance closed.", "提炼之塔入口已关闭。"),
         ("[{0}] Defeat {1} - {2}/{3}", "[{0}] 击败 {1} - {2}/{3}"),
+        ("[{mapName}] White Wizard corps invasion!", "[{mapName}] 白魔法师军团入侵！"),
+        ("[{mapName}] White Wizard corps invasion has ended.", "[{mapName}] 白魔法师军团入侵已结束。"),
     };
 
     /// <inheritdoc />
@@ -164,6 +166,12 @@ public sealed class AddChineseZhCnTranslationsUpdatePlugIn : UpdatePlugInBase
 
     /// <inheritdoc />
     public override DateTime CreatedAt => new(2027, 1, 1, 12, 0, 0, DateTimeKind.Utc);
+
+    /// <inheritdoc />
+    public override DateTime UpdatedAt => new(2027, 1, 1, 12, 15, 0, DateTimeKind.Utc);
+
+    /// <inheritdoc />
+    public override int Version => 2;
 
     /// <inheritdoc />
     protected override ValueTask ApplyAsync(IContext context, GameConfiguration gameConfiguration)
@@ -223,7 +231,7 @@ public sealed class AddChineseZhCnTranslationsUpdatePlugIn : UpdatePlugInBase
         foreach (var configuration in gameConfiguration.PlugInConfigurations)
         {
             var custom = configuration.CustomConfiguration;
-            if (string.IsNullOrEmpty(custom) || custom.Contains("||zh-CN=", StringComparison.Ordinal))
+            if (string.IsNullOrEmpty(custom))
             {
                 continue;
             }
@@ -231,7 +239,8 @@ public sealed class AddChineseZhCnTranslationsUpdatePlugIn : UpdatePlugInBase
             var updated = custom;
             foreach (var (english, chinese) in Messages)
             {
-                if (updated.Contains(english, StringComparison.Ordinal))
+                if (updated.Contains(english, StringComparison.Ordinal)
+                    && !updated.Contains(english + "||zh-CN=", StringComparison.Ordinal))
                 {
                     updated = updated.Replace(english, english + "||zh-CN=" + chinese, StringComparison.Ordinal);
                 }

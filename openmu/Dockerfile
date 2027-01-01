@@ -21,5 +21,7 @@ USER 1000
 COPY --from=build /out/MUnique.OpenMU.MuPlugins.dll /out/Serilog.Formatting.Compact.dll /app/plugins/
 # zh-CN satellite of GameLogic: the official one has no PlayerMessage table (server chat messages).
 COPY --from=build /loc/out/zh-CN/MUnique.OpenMU.GameLogic.resources.dll /app/zh-CN/MUnique.OpenMU.GameLogic.resources.dll
+# Accounts use the neutral 'zh' culture; add the same tables as a 'zh' satellite (ResourceManager does not upgrade zh -> zh-CN).
+COPY --from=build /loc/out/zh/MUnique.OpenMU.GameLogic.resources.dll /app/zh/MUnique.OpenMU.GameLogic.resources.dll
 COPY appsettings.Production.json /app/
 ENV DOTNET_STARTUP_HOOKS=/app/plugins/MUnique.OpenMU.MuPlugins.dll
