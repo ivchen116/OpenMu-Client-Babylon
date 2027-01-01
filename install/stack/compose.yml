@@ -34,7 +34,17 @@ services:
         OPENMU_IMAGE: ${OPENMU_IMAGE}
     restart: unless-stopped
     env_file: ${MU_STATE}/env/openmu.env
-    ports: !reset []
+    # Native PC clients dial the connect server (44405 S6EP3 / 44406 open-source client), the game servers and the chat server directly.
+    ports: !override
+      - "44405:44405"
+      - "44406:44406"
+      - "55901:55901"
+      - "55902:55902"
+      - "55903:55903"
+      - "55904:55904"
+      - "55905:55905"
+      - "55906:55906"
+      - "55980:55980"
     # Replaces OpenMU's .htpasswd mount: Caddy guards the admin panel instead of nginx.
     volumes: !override
       - openmu-logs:/app/logs

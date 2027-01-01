@@ -11,9 +11,13 @@ export function databaseUrl(c: Config): string {
   return `postgres://postgres:${encodeURIComponent(c.postgresPassword)}@${HOSTS.database}:5432/openmu`;
 }
 
-/** The OpenMU ports the proxy may dial: connect server and game servers of both port schemes, on loopback only. */
-export function allowTargets(): string {
-  return [PORTS.connect, ...ALL_GAME_PORTS].map(p => `127.0.0.1:${p}`).join(',');
+/** OpenMU's chat server, which the web client's chat rooms dial through the proxy too (CHAT_SERVER_PORT). */
+const CHAT_PORT = 55980;
+
+/** The OpenMU ports the proxy may dial: connect server, game servers of both port schemes and the chat server. IP mode also allows the host's own address, which is what OpenMU advertises there. */
+export function allowTargets(c?: Pick<Config, 'mode' | 'publicIp'>): string {
+  const hosts = c?.mode === 'ip' && c.publicIp ? ['127.0.0.1', c.publicIp] : ['127.0.0.1'];
+  return [PORTS.connect, ...ALL_GAME_PORTS, CHAT_PORT].flatMap(p => hosts.map(h => `${h}:${p}`)).join(',');
 }
 
 /** Where the cash shop gate checks that the game port is closed to the internet. */
@@ -29,14 +33,14 @@ export function serviceEnv(c: Config): Partial<Record<Service, Env>> {
     openmu: {
       DB_ADMIN_PW: c.postgresPassword,
       ASPNETCORE_ENVIRONMENT: 'Production',
-      // The proxy dials OpenMU on loopback, so that is the address it advertises; no public IP lookup.
-      RESOLVE_IP: 'loopback',
+      // IP mode advertises the server's own address, so native PC clients can follow the game server address; domain mode keeps loopback.
+      RESOLVE_IP: c.mode === 'ip' && c.publicIp ? c.publicIp : 'loopback',
       MARKETPLACE_ESCROW_SECRET: c.escrowSecret,
     },
     proxy: {
       PORT: String(PORTS.proxy),
       HOSTNAME: '0.0.0.0',
-      ALLOW_TARGETS: allowTargets(),
+      ALLOW_TARGETS: allowTargets(c),
       LOG_PACKETS: 'off',
       TRACK: 'on',
       TRACK_DB_PATH: DATA.track,

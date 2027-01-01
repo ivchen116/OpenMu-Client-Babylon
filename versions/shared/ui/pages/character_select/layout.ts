@@ -58,7 +58,7 @@ export const DESC_ROW_MAX = 75;
 export const PANEL_ALPHA = 143 / 255;
 
 export const NAME_MAX_LENGTH = 10;
-export const NAME_MIN_LENGTH = 4;
+export const NAME_MIN_LENGTH = 3;
 
 export const CLASS_TYPE = {
   WIZARD: 0,
@@ -231,7 +231,8 @@ export const COMMAND_LABEL_KEY: TextKey = 'stat.command';
 export const COMMAND_VALUE = '25';
 
 export function hasSpecialCharacters(name: string): boolean {
-  return !/^[0-9A-Za-z]*$/.test(name);
+  // ASCII letters/digits plus the CJK block (like the server's CharacterNameRegex).
+  return !/^[0-9A-Za-z\u4e00-\u9fa5]*$/.test(name);
 }
 
 export function separateTextIntoLines(
