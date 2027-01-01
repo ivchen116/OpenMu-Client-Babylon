@@ -1,0 +1,354 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AccountChatBannedResult" xml:space="preserve"><value>[{0}] 账号 {1} 已被禁言 {2} 分钟</value></data>
+  <data name="AccountHasBeenBanned" xml:space="preserve"><value>[{0}] 账号 {1} 已被封禁。</value></data>
+  <data name="AccountNotFound" xml:space="preserve"><value>账号未找到。</value></data>
+  <data name="AccountOfHasBeenBanned" xml:space="preserve"><value>[{0}] {1} 的账号已被封禁。</value></data>
+  <data name="AccountPropertyNotFound" xml:space="preserve"><value>未找到账号属性。</value></data>
+  <data name="AddingMultiplePointsWhileMiniGameNotAllowed" xml:space="preserve"><value>进行小游戏时不能同时分配多个属性点。</value></data>
+  <data name="AllianceChatMirrored" xml:space="preserve"><value>你的联盟聊天已同步到 Discord。绑定了 Discord 的成员可以在那里查看和发言。</value></data>
+  <data name="AlreadyInDuel" xml:space="preserve"><value>你已经在决斗中。</value></data>
+  <data name="ArgumentInvalidType" xml:space="preserve"><value>参数 {0} 的类型无效，应为 {1} 类型。</value></data>
+  <data name="AttributeNotAvailable" xml:space="preserve"><value>属性不可用。</value></data>
+  <data name="AvailableLanguagesCaption" xml:space="preserve"><value>可用语言：</value></data>
+  <data name="AwardMoneyFailByFullInventory" xml:space="preserve"><value>无法发放奖励金币，背包已满。</value></data>
+  <data name="BloodCastleArchangelAquiredMessageFormat" xml:space="preserve"><value>{0} 获得了 {1}</value></data>
+  <data name="BloodCastleCrystalStatusDestroyed" xml:space="preserve"><value>{0} 破坏了水晶雕像！</value></data>
+  <data name="CantDeleteGuildMember" xml:space="preserve"><value>无法删除公会成员，请先将其角色移出公会。</value></data>
+  <data name="CantEnterEventWithItem" xml:space="preserve"><value>当前装备的 '{0}' 无法带入活动。</value></data>
+  <data name="CantEquipItemDuringEvent" xml:space="preserve"><value>活动期间不能穿戴此物品。</value></data>
+  <data name="CantResetStatsNotInSafezone" xml:space="preserve"><value>只能在安全区内洗点。</value></data>
+  <data name="CantResetStatsWithOpenedWindows" xml:space="preserve"><value>有窗口打开时无法洗点。</value></data>
+  <data name="CantResetWithOpenedWindows" xml:space="preserve"><value>有窗口打开时无法转生。</value></data>
+  <data name="CashShopCharacterClassUnlocked" xml:space="preserve"><value>你现在可以创建 {0} 职业的角色了。</value></data>
+  <data name="CashShopInventoryExtended" xml:space="preserve"><value>你的背包已扩容。请重新选择角色以使用新的空间。</value></data>
+  <data name="CashShopVaultExtended" xml:space="preserve"><value>你的仓库已扩容。</value></data>
+  <data name="CharacterHasNoStatAttribute" xml:space="preserve"><value>角色没有 '{0}' 属性。</value></data>
+  <data name="CharacterInfoAccountNameFormat" xml:space="preserve"><value>账号名：{0}</value></data>
+  <data name="CharacterInfoFormat" xml:space="preserve"><value>Id: {0}
+名称: {1}
+职业: {2}
+槽位: {3}
+创建日期: {4}
+经验: {5}
+升级点数: {6}
+大师经验: {7}
+大师升级点数: {8}
+位置: {9}({10}, {11})
+击杀数: {12}
+状态剩余秒数: {13}
+状态: {14}
+状态: {15}
+已用果实点数: {16}
+已用负果实点数: {17}
+背包扩展: {18}</value></data>
+  <data name="CharacterNameAlreadyExists" xml:space="preserve"><value>已存在同名角色。</value></data>
+  <data name="CharacterNameIsRequired" xml:space="preserve"><value>角色名不能为空。</value></data>
+  <data name="CharacterNameRequired" xml:space="preserve"><value>角色名不能为空。</value></data>
+  <data name="CharacterNotFound" xml:space="preserve"><value>未找到角色 '{0}'。</value></data>
+  <data name="CharacterNotStrongEnoughMessage" xml:space="preserve"><value>你的实力还不够。</value></data>
+  <data name="CharacterTooStrongMessage" xml:space="preserve"><value>你自己已经足够强了。</value></data>
+  <data name="CharacterWithNameAlreadyExists" xml:space="preserve"><value>已存在同名角色。</value></data>
+  <data name="ChatBanMinutesRemaining" xml:space="preserve"><value>禁言剩余：{0} 分钟。</value></data>
+  <data name="ChatBanRemoved" xml:space="preserve"><value>[{0}] {1} 账号的禁言已解除。</value></data>
+  <data name="ChatBanSecondsRemaining" xml:space="preserve"><value>禁言剩余：{0} 秒。</value></data>
+  <data name="CommandDoesNotExist" xml:space="preserve"><value>命令 '{0}' 不存在。</value></data>
+  <data name="CommandExtensionsArgumentInvalidType" xml:space="preserve"><value>参数 {0} 的类型无效，应为 {1} 类型。</value></data>
+  <data name="CommandExtensionsInvalidArgumentCount" xml:space="preserve"><value>该命令需要 {0} 个参数，实际给了 {1} 个。</value></data>
+  <data name="CommandExtensions_RequiredArgumentMissing" xml:space="preserve"><value>缺少必需参数 {0}。</value></data>
+  <data name="CommandNeedsArguments" xml:space="preserve"><value>该命令需要 {0} 个参数，实际给了 {1} 个。</value></data>
+  <data name="CommandResultPlayerDisconnected" xml:space="preserve"><value>[{0}] {1} 已被断开连接。</value></data>
+  <data name="CrywolfAltarCooldown" xml:space="preserve"><value>圣狼祭坛（{0}）尚不能缔结契约。</value></data>
+  <data name="CrywolfAltarNotAvailable" xml:space="preserve"><value>圣狼祭坛（{0}）当前不可缔结契约。</value></data>
+  <data name="CrywolfAttackStartsInMinutes" xml:space="preserve"><value>巴卡斯大军将在 {0} 分钟后进攻。</value></data>
+  <data name="CrywolfAttackStartsInSeconds" xml:space="preserve"><value>巴卡斯大军将在 {0} 秒后进攻。</value></data>
+  <data name="CrywolfBalgassAlive" xml:space="preserve"><value>巴卡斯活到了战斗结束。</value></data>
+  <data name="CrywolfBalgassAppeared" xml:space="preserve"><value>巴卡斯来了！保护圣狼雕像！</value></data>
+  <data name="CrywolfBalgassDefeated" xml:space="preserve"><value>在英雄们的协助下击败了巴卡斯！</value></data>
+  <data name="CrywolfBalgassKilled" xml:space="preserve"><value>巴卡斯被 {0} 击杀了！</value></data>
+  <data name="CrywolfBarrierCreated" xml:space="preserve"><value>圣狼雕像的屏障已生成。</value></data>
+  <data name="CrywolfBarrierDisappeared" xml:space="preserve"><value>圣狼雕像的屏障已消失。</value></data>
+  <data name="CrywolfBarrierStatus" xml:space="preserve"><value>守护圣狼雕像的缪斯：{0}，屏障：{1}%。</value></data>
+  <data name="CrywolfBattleOnOtherServer" xml:space="preserve"><value>狼堡争夺战在其他服务器进行。</value></data>
+  <data name="CrywolfContractAttempt" xml:space="preserve"><value>{0} 正在尝试与祭坛（{1}）缔结契约！</value></data>
+  <data name="CrywolfContractAttemptInfo" xml:space="preserve"><value>契约将在 {0} 秒后生效，完成前请不要移动。</value></data>
+  <data name="CrywolfContractCancelled" xml:space="preserve"><value>与祭坛（{0}）的连接已取消。</value></data>
+  <data name="CrywolfContractMounted" xml:space="preserve"><value>骑乘坐骑时无法缔结祭坛契约。</value></data>
+  <data name="CrywolfContractRequirement" xml:space="preserve"><value>缔结祭坛契约需要等级 {0} 以上的缪斯。</value></data>
+  <data name="CrywolfContractValid" xml:space="preserve"><value>你已连接到圣狼祭坛（{0}）。</value></data>
+  <data name="CrywolfContractValidToOthers" xml:space="preserve"><value>{0} 已让缪斯连接到圣狼祭坛（{1}）。</value></data>
+  <data name="CrywolfContractWrongPosition" xml:space="preserve"><value>你需要站在圣狼祭坛（{0}）上才能缔结契约。</value></data>
+  <data name="CrywolfContractsStartInMinutes" xml:space="preserve"><value>狼祭坛契约将在 {0} 分钟后开始。</value></data>
+  <data name="CrywolfContractsStartInSeconds" xml:space="preserve"><value>狼祭坛契约将在 {0} 秒后开始。</value></data>
+  <data name="CrywolfCurrentScore" xml:space="preserve"><value>你当前的 MvP 积分为 {0}。</value></data>
+  <data name="CrywolfDarkElfKilled" xml:space="preserve"><value>巴卡斯军团的暗黑指挥官（{0}）被 {1} 击杀了！</value></data>
+  <data name="CrywolfDefenseFailed" xml:space="preserve"><value>防守失败！圣狼雕像已被巴卡斯占领。</value></data>
+  <data name="CrywolfDefenseSucceeded" xml:space="preserve"><value>防守成功！圣狼雕像守住了。</value></data>
+  <data name="CrywolfNoAltarContracted" xml:space="preserve"><value>没有缪斯的守护，圣狼雕像将被夺走。</value></data>
+  <data name="CrywolfNotActive" xml:space="preserve"><value>狼堡攻城战未开启。</value></data>
+  <data name="CrywolfNotify1" xml:space="preserve"><value>巴卡斯已与昆顿军团联手，正准备进攻狼堡城堡。</value></data>
+  <data name="CrywolfNotify2" xml:space="preserve"><value>巴卡斯大军已准备进攻狼堡城堡。</value></data>
+  <data name="CrywolfProceeds" xml:space="preserve"><value>狼堡攻城战从状态 {0} 继续。</value></data>
+  <data name="CrywolfRankResult" xml:space="preserve"><value>你的 MvP 排名是 {0}。你获得了 {1} 点经验。</value></data>
+  <data name="CrywolfReady" xml:space="preserve"><value>巴卡斯大军正向狼堡城堡进军。</value></data>
+  <data name="CrywolfRunsOnOtherServer" xml:space="preserve"><value>狼堡攻城战在游戏服务器 {0} 上进行。</value></data>
+  <data name="CrywolfStart" xml:space="preserve"><value>巴卡斯大军进攻狼堡城堡！</value></data>
+  <data name="CrywolfStatueAttack" xml:space="preserve"><value>巴卡斯大军开始攻击圣狼雕像！</value></data>
+  <data name="DisconnectedByAdmin" xml:space="preserve"><value>你被管理员断开连接。</value></data>
+  <data name="DisconnectedByGameMaster" xml:space="preserve"><value>你被游戏管理员断开连接。</value></data>
+  <data name="DiscordLinkCode" xml:space="preserve"><value>绑定 Discord 的验证码为 {0}。请在 Discord 中使用机器人的 /link 命令并在 {1} 分钟内输入。</value></data>
+  <data name="DiscordLinked" xml:space="preserve"><value>你的账号已绑定到 Discord 用户 {0}（显示为 {1}）。使用 /discord unlink 解除绑定。</value></data>
+  <data name="DiscordNotLinked" xml:space="preserve"><value>你的账号尚未绑定 Discord。使用 /discord link 获取绑定码。</value></data>
+  <data name="DiscordNotifications" xml:space="preserve"><value>Discord 私信通知：{0}。使用 /discord notify login, letter 或 friend 开关。</value></data>
+  <data name="DiscordUnlinked" xml:space="preserve"><value>你的账号已解除 Discord 绑定。</value></data>
+  <data name="DoppelgangerIceWalkerAppeared" xml:space="preserve"><value>冰行者出现了！在 1 分钟内击杀它，否则后续怪物会变强。</value></data>
+  <data name="DoppelgangerIceWalkerEscaped" xml:space="preserve"><value>冰行者逃走了！后续怪物已变强。</value></data>
+  <data name="DoppelgangerIceWalkerKilled" xml:space="preserve"><value>冰行者已被击败！</value></data>
+  <data name="DuelBattleBeginsInSecondsFormat" xml:space="preserve"><value>决斗将在 {0} 秒后开始</value></data>
+  <data name="DuelChannelIsFull" xml:space="preserve"><value>决斗频道已满。</value></data>
+  <data name="DuelRequestMustBeOnSameMap" xml:space="preserve"><value>只能与同一地图的玩家决斗。</value></data>
+  <data name="DurationMustBeLongerThan0" xml:space="preserve"><value>时长必须大于 0 分钟。</value></data>
+  <data name="EquipmentHasChangedMessage" xml:space="preserve"><value>装备已更换。</value></data>
+  <data name="ErrorDuringSendingLetter" xml:space="preserve"><value>发送信件时发生错误。</value></data>
+  <data name="EventMapCreatedOnEntranceWithoutTimetable" xml:space="preserve"><value>活动地图以入口方式创建，没有固定时间表。</value></data>
+  <data name="EventNotImplementedYet" xml:space="preserve"><value>此活动尚未实现。</value></data>
+  <data name="GensBattleZoneMembersOnly" xml:space="preserve"><value>只有 Gens（阵营）成员才能进入战场区域。</value></data>
+  <data name="GensContributionGainedFormat" xml:space="preserve"><value>你获得了 {0} 点贡献值。</value></data>
+  <data name="GensContributionLostFormat" xml:space="preserve"><value>你失去了 {0} 点贡献值。</value></data>
+  <data name="GensKillAbuseLimitFormat" xml:space="preserve"><value>你最近击杀 {0} 过于频繁，因此无法获得贡献值。</value></data>
+  <data name="GensKillAbuseWarningFormat" xml:space="preserve"><value>你最近 {1} 次击杀了 {0}。从第 {2} 次击杀起，击杀 {0} 将不再获得贡献值。</value></data>
+  <data name="GensNoPartyInBattleZone" xml:space="preserve"><value>战场区域内不能组队。</value></data>
+  <data name="GensNoPartyWithOtherGens" xml:space="preserve"><value>不能与敌对阵营的成员组队。</value></data>
+  <data name="GensPartyLeftInBattleZone" xml:space="preserve"><value>战场区域内队伍不生效，你已离开队伍。</value></data>
+  <data name="GensRequiredToCreateGuild" xml:space="preserve"><value>需要加入 Gens（阵营）才能创建公会。</value></data>
+  <data name="GoblinPointsForPlayTime" xml:space="preserve"><value>你获得了 {0} 点哥布林点数（在线时长奖励）。</value></data>
+  <data name="GuildChatMirrored" xml:space="preserve"><value>你的公会聊天已同步到 Discord。绑定了 Discord 的成员可以在那里查看和发言。</value></data>
+  <data name="GuildDisconnectResult" xml:space="preserve"><value>[{0}] {1} 已被断开连接。</value></data>
+  <data name="GuildNotFound" xml:space="preserve"><value>未找到公会 {0}。</value></data>
+  <data name="HappyHourEventHasBeenStarted" xml:space="preserve"><value>欢乐时光活动已开始！</value></data>
+  <data name="ImperialGuardianLevelTooLow" xml:space="preserve"><value>需要至少 {0} 级才能进入帝国守护者要塞。</value></data>
+  <data name="InvalidCharacterLevel" xml:space="preserve"><value>等级无效——必须在 1 到 {0} 之间。</value></data>
+  <data name="InvalidLevelUpPoints" xml:space="preserve"><value>升级点数无效——必须大于等于 0。</value></data>
+  <data name="InvalidLostMap" xml:space="preserve"><value>无效的失落地图。</value></data>
+  <data name="InvalidMasterLevelUpPoints" xml:space="preserve"><value>大师升级点数无效——必须大于等于 0。</value></data>
+  <data name="InvalidMerchantId" xml:space="preserve"><value>无效的 NPC ID “{0}”，请提供有效的商人 NPC ID。</value></data>
+  <data name="InvalidMoneyAmount" xml:space="preserve"><value>金币数量无效——必须在 0 到 {0} 之间。</value></data>
+  <data name="InvalidResetsAmount" xml:space="preserve"><value>转生次数无效——必须大于 0。</value></data>
+  <data name="InvalidResetsWithLimits" xml:space="preserve"><value>转生次数无效——必须在 0 到 {0} 之间。</value></data>
+  <data name="InvalidStatValue" xml:space="preserve"><value>无效的 {0}——必须大于 1。</value></data>
+  <data name="InvalidStatValueRange" xml:space="preserve"><value>无效的 {0}——必须在 0 到 {1} 之间。</value></data>
+  <data name="InvasionMonsterDefeated" xml:space="preserve"><value>{0} 击败了 {1} {2}！</value></data>
+  <data name="InventoryFull" xml:space="preserve"><value>背包已满</value></data>
+  <data name="InventoryNotEnoughSpace" xml:space="preserve"><value>背包空间不足。</value></data>
+  <data name="ItemBoxRequiresLevel" xml:space="preserve"><value>需要 {0} 级才能打开此箱子。</value></data>
+  <data name="ItemCannotBeDropped" xml:space="preserve"><value>此物品无法丢弃。</value></data>
+  <data name="ItemCannotBeRepaired" xml:space="preserve"><value>此物品无法修理。</value></data>
+  <data name="ItemCannotBeSoldInPersonalStore" xml:space="preserve"><value>此物品无法在个人商店出售。</value></data>
+  <data name="ItemCannotBeSoldToNpc" xml:space="preserve"><value>此物品无法出售。</value></data>
+  <data name="ItemCannotBeStored" xml:space="preserve"><value>此物品无法存入仓库。</value></data>
+  <data name="ItemCannotBeTraded" xml:space="preserve"><value>此物品无法交易。</value></data>
+  <data name="ItemCreatedResult" xml:space="preserve"><value>[{0}] 已创建 {1}</value></data>
+  <data name="ItemDoesNotBelongToYou" xml:space="preserve"><value>此物品不属于你。</value></data>
+  <data name="ItemEffectNotFound" xml:space="preserve"><value>未找到该物品的效果。</value></data>
+  <data name="ItemGroupNumberNotExists" xml:space="preserve"><value>{0} {1} 不存在。</value></data>
+  <data name="ItemIsBoundToInventoryOfCharacter" xml:space="preserve"><value>此物品绑定在该角色的背包上。</value></data>
+  <data name="ItemLevelExceeded" xml:space="preserve"><value>等级不能超过 {0}。</value></data>
+  <data name="ItemUnknown" xml:space="preserve"><value>未知物品</value></data>
+  <data name="KalimaEntranceNotFound" xml:space="preserve"><value>未找到卡利玛入口。</value></data>
+  <data name="KanturuBarrierOpening" xml:space="preserve"><value>屏障开启了——高塔在等着你！</value></data>
+  <data name="KanturuBothMayaHandsAppeared" xml:space="preserve"><value>玛雅的两只手都出现了！把它们全部击败！</value></data>
+  <data name="KanturuDefeat" xml:space="preserve"><value>坎特鲁活动结束了。下次好运！</value></data>
+  <data name="KanturuMayaHandsFallen" xml:space="preserve"><value>玛雅之手倒下了！拾取你的战利品——梦魇将在 10 秒后苏醒……</value></data>
+  <data name="KanturuMayaLeftHandAppeared" xml:space="preserve"><value>玛雅（左手）出现了！摧毁它！</value></data>
+  <data name="KanturuMayaRightHandAppeared" xml:space="preserve"><value>玛雅（右手）出现了！摧毁它！</value></data>
+  <data name="KanturuMayaRises" xml:space="preserve"><value>玛雅从提炼之塔深处升起！</value></data>
+  <data name="KanturuNightmareAppeared" xml:space="preserve"><value>梦魇出现了！击败它即可获胜！</value></data>
+  <data name="KanturuNightmareGuardiansAppeared" xml:space="preserve"><value>梦魇的守护者出现了！梦魇将在 3 秒后苏醒！</value></data>
+  <data name="KanturuNightmareTeleport2" xml:space="preserve"><value>梦魇瞬间移动了！别让它跑了！</value></data>
+  <data name="KanturuNightmareTeleport3" xml:space="preserve"><value>梦魇再次瞬间移动！保持攻击！</value></data>
+  <data name="KanturuNightmareTeleport4" xml:space="preserve"><value>梦魇已是最后一搏！解决它！</value></data>
+  <data name="KanturuPhase1Cleared" xml:space="preserve"><value>第 1 阶段通过！第 2 阶段将在 2 分钟后开始……</value></data>
+  <data name="KanturuPhase1Start" xml:space="preserve"><value>第 1 阶段：击败怪物以解除玛雅力量的封印！</value></data>
+  <data name="KanturuPhase2Cleared" xml:space="preserve"><value>第 2 阶段通过！第 3 阶段将在 2 分钟后开始……</value></data>
+  <data name="KanturuPhase2Start" xml:space="preserve"><value>第 2 阶段：玛雅的更多仆从到来了！</value></data>
+  <data name="KanturuPhase3Start" xml:space="preserve"><value>第 3 阶段：最后的波次到来了！</value></data>
+  <data name="KanturuRequiredItemDestroyed" xml:space="preserve"><value>你的 {0} 被摧毁了！你将被赶出坎特鲁提炼之塔。</value></data>
+  <data name="KanturuTowerClosed" xml:space="preserve"><value>坎特鲁之塔已关闭。</value></data>
+  <data name="KanturuTowerClosingWarning" xml:space="preserve"><value>坎特鲁之塔将在 5 分钟后关闭！</value></data>
+  <data name="KanturuTowerConquered" xml:space="preserve"><value>坎特鲁提炼之塔被攻占了！高塔现已开启。</value></data>
+  <data name="KanturuVictory" xml:space="preserve"><value>梦魇被击败了！坎特鲁提炼之塔属于你了！</value></data>
+  <data name="KillAllMonstersFormat" xml:space="preserve"><value>击杀了 {0} 只怪物。</value></data>
+  <data name="LanguageChanged" xml:space="preserve"><value>语言已切换为 '{0}'（{1}）。</value></data>
+  <data name="LetterInvalid" xml:space="preserve"><value>信件无效。</value></data>
+  <data name="LevelInformation" xml:space="preserve"><value>'{0}' 的等级：{1}。</value></data>
+  <data name="LevelTooLowToEnterMap" xml:space="preserve"><value>你的等级太低，无法进入此地图。</value></data>
+  <data name="LevelUpCongrats" xml:space="preserve"><value>恭喜，你现在 {0} 级了。</value></data>
+  <data name="LevelUpPointsInfo" xml:space="preserve"><value>'{0}' 的升级点数：{1}。</value></data>
+  <data name="LoginAttemptWarning" xml:space="preserve"><value>有其他用户尝试登录此账号。如果这不是你，请修改密码。</value></data>
+  <data name="LoginNameRequired" xml:space="preserve"><value>账号名不能为空。</value></data>
+  <data name="MapIsNotActive" xml:space="preserve"><value>此地图不可用。</value></data>
+  <data name="MapNotFound" xml:space="preserve"><value>未找到地图 {0}。</value></data>
+  <data name="MasterLevelInfo" xml:space="preserve"><value>'{0}' 的大师等级：{1}。</value></data>
+  <data name="MasterLevelUpCongrats" xml:space="preserve"><value>恭喜，你现在是大师等级 {0} 了。</value></data>
+  <data name="MasterLevelUpPointsInfo" xml:space="preserve"><value>'{0}' 的大师升级点数：{1}。</value></data>
+  <data name="MaximumAttributeValueReachedFormat" xml:space="preserve"><value>{0} {1} 已达到上限。</value></data>
+  <data name="MaximumResetsReached" xml:space="preserve"><value>已达到 {0} 的最大转生次数。</value></data>
+  <data name="MiniGameCantStartWithLessThanPlayers" xml:space="preserve"><value>玩家少于 {0} 人时无法开始。</value></data>
+  <data name="MiniGameForceRestartFormat" xml:space="preserve"><value>正在进行的 {0} 活动已停止，新的活动即将开始。</value></data>
+  <data name="MiniGameForceStartInitiatedFormat" xml:space="preserve"><value>{0} 即将开始。</value></data>
+  <data name="MiniGameForceStartUnavailableFormat" xml:space="preserve"><value>此游戏服务器上无法进行 {0} 活动。</value></data>
+  <data name="MiniGameStartsInMinutesFormat" xml:space="preserve"><value>{0} 将在 {1} 分钟后开始。</value></data>
+  <data name="MissingMapRequirement" xml:space="preserve"><value>缺少进入地图的条件：{0}</value></data>
+  <data name="MoneyInfo" xml:space="preserve"><value>'{0}' 的金币：{1}。</value></data>
+  <data name="MonsterCreatedByGameMaster" xml:space="preserve"><value>已创建编号 {0} 的怪物，id：{1}。</value></data>
+  <data name="MonsterNotFoundById" xml:space="preserve"><value>未找到 id 为 {0} 的怪物。</value></data>
+  <data name="MonsterNotFoundByNumber" xml:space="preserve"><value>未找到编号为 {0} 的怪物。</value></data>
+  <data name="MovedByGameMaster" xml:space="preserve"><value>你被游戏管理员移动了。</value></data>
+  <data name="MovedPlayerResult" xml:space="preserve"><value>[{0}] {1} 已被移动到 {2}，坐标 {3}, {4}</value></data>
+  <data name="MuHelperAlreadyRunning" xml:space="preserve"><value>MU 助手已在运行中。</value></data>
+  <data name="MuHelperCantHandleStatus" xml:space="preserve"><value>MU 助手无法处理状态：{0}</value></data>
+  <data name="MuHelperIsDisabled" xml:space="preserve"><value>MU 助手已禁用</value></data>
+  <data name="MuHelperMaximumLevel" xml:space="preserve"><value>超过 {0} 级后无法使用 MU 助手。</value></data>
+  <data name="MuHelperMinimumLevel" xml:space="preserve"><value>{0} 级之后可以使用 MU 助手。</value></data>
+  <data name="MuHelperRequiresMoney" xml:space="preserve"><value>MU 助手需要 {0} 金币。</value></data>
+  <data name="NameRequired" xml:space="preserve"><value>名称不能为空。</value></data>
+  <data name="NextResetInfoCompactNoItem" xml:space="preserve"><value>转生 #{0}：需要等级 {1}、金币 {2}；给予 {3} 点，累计 {4}</value></data>
+  <data name="NextResetInfoCompactWithItem" xml:space="preserve"><value>转生 #{0}：需要等级 {1}、金币 {2}、{3} x {4}；给予 {5} 点，累计 {6}</value></data>
+  <data name="NoDuelDuringGuildWar" xml:space="preserve"><value>公会战期间无法开始决斗。</value></data>
+  <data name="NoDuelDuringMiniGame" xml:space="preserve"><value>小游戏进行中无法开始决斗。</value></data>
+  <data name="NoDuelDuringSelfDefense" xml:space="preserve"><value>自卫状态激活时无法开始决斗。</value></data>
+  <data name="NoDuelWhileBeingPlayerKiller" xml:space="preserve"><value>你是红名（Player Killer）时无法开始决斗。</value></data>
+  <data name="NoDuelWithOpenedNpcDialog" xml:space="preserve"><value>打开 NPC 对话框时无法开始决斗。</value></data>
+  <data name="NoDuelWithPlayerKiller" xml:space="preserve"><value>无法与红名玩家决斗。</value></data>
+  <data name="NoDuelWithWrongState" xml:space="preserve"><value>有玩家处于错误状态，无法开始决斗。</value></data>
+  <data name="NoItemToRepair" xml:space="preserve"><value>没有可修理的物品。</value></data>
+  <data name="NoKalimaGateInSafezone" xml:space="preserve"><value>安全区内不能创建卡利玛之门。</value></data>
+  <data name="NoKalimaGateOnEventMap" xml:space="preserve"><value>活动地图上不能创建卡利玛之门。</value></data>
+  <data name="NoWarehouseNpcFound" xml:space="preserve"><value>未找到仓库 NPC</value></data>
+  <data name="NotEnoughItemsForReset" xml:space="preserve"><value>转生所需物品不足，需要 {0} x {1}。</value></data>
+  <data name="NotEnoughItemsForStatReset" xml:space="preserve"><value>洗点所需物品不足，需要 {0} x {1}。</value></data>
+  <data name="NotEnoughLevelUpPointsAvailable" xml:space="preserve"><value>没有足够的升级点数。</value></data>
+  <data name="NotEnoughMoney" xml:space="preserve"><value>你的金币不足</value></data>
+  <data name="NotEnoughMoneyForReset" xml:space="preserve"><value>金币不足，转生需要 {0} 金币。</value></data>
+  <data name="NotEnoughMoneyForStatReset" xml:space="preserve"><value>金币不足，洗点需要 {0} 金币。</value></data>
+  <data name="NotEnoughMoneyToEnter" xml:space="preserve"><value>进入 {0} 的金币不足。</value></data>
+  <data name="NotEnoughMoneyToProceed" xml:space="preserve"><value>金币不足，无法继续</value></data>
+  <data name="NotEnoughMoneyToRepair" xml:space="preserve"><value>你的金币不足，无法修理。</value></data>
+  <data name="NotEnoughMoneyToSendLetter" xml:space="preserve"><value>金币不足，无法发送信件。</value></data>
+  <data name="NotEnteredTheGame" xml:space="preserve"><value>尚未进入游戏。</value></data>
+  <data name="NpcIsNotMerchant" xml:space="preserve"><value>不是有效的商人 NPC。</value></data>
+  <data name="NpcNotFoundById" xml:space="preserve"><value>未找到 id 为 {0} 的 NPC。</value></data>
+  <data name="NpcRemovedById" xml:space="preserve"><value>已移除 id 为 {0} 的 NPC。</value></data>
+  <data name="OfflineLevelingAlreadyActive" xml:space="preserve"><value>此账号已开启离线练级。</value></data>
+  <data name="OfflineLevelingFailed" xml:space="preserve"><value>无法开始离线练级，请在安全点重试。</value></data>
+  <data name="OfflineLevelingInMiniGame" xml:space="preserve"><value>活动期间不能开始离线练级。</value></data>
+  <data name="OfflineLevelingMuHelperNotRunning" xml:space="preserve"><value>必须先运行 MU 助手才能开始离线练级。</value></data>
+  <data name="OfflineLevelingMustBeAlive" xml:space="preserve"><value>必须先保持存活才能开始离线练级。</value></data>
+  <data name="OfflineLevelingNoCharacterSelected" xml:space="preserve"><value>未选择角色。</value></data>
+  <data name="OfflineLevelingNotOnMap" xml:space="preserve"><value>必须在地图上才能开始离线练级。</value></data>
+  <data name="OfflineLevelingStarted" xml:space="preserve"><value>离线练级已开始。你可以随时重新登录来停止。</value></data>
+  <data name="OnlineCountInfo" xml:space="preserve"><value>[{0}] {1} 名 GM 和 {2} 名玩家在线</value></data>
+  <data name="OpenStorePlayerNotFound" xml:space="preserve"><value>开设商店：未找到玩家。</value></data>
+  <data name="OtherPlayerAlreadyInDuel" xml:space="preserve"><value>对方玩家已在决斗中。</value></data>
+  <data name="PartyNotPossibleDuringEvent" xml:space="preserve"><value>此活动期间无法组队。</value></data>
+  <data name="PickupLimitReached" xml:space="preserve"><value>'{0}' 已达携带上限。</value></data>
+  <data name="PkClearCommandOnlyForGameMasters" xml:space="preserve"><value>此命令仅限游戏管理员使用。</value></data>
+  <data name="PkClearOnlyClearOwnPk" xml:space="preserve"><value>你只能清除自己的 PK 状态。</value></data>
+  <data name="PkClearTargetNotPlayerKiller" xml:space="preserve"><value>{0} 不是红名玩家。</value></data>
+  <data name="PkClearYouAreNotPlayerKiller" xml:space="preserve"><value>你不是红名玩家。</value></data>
+  <data name="PkClearedResult" xml:space="preserve"><value>[{0}] 已清除 {1} 次击杀。</value></data>
+  <data name="PkStatusClearedByGameMaster" xml:space="preserve"><value>你的玩家击杀数已被游戏管理员清除。</value></data>
+  <data name="PlayerEnteredGameMessage" xml:space="preserve"><value>{0} 进入了游戏。</value></data>
+  <data name="PlayerIsAlreadyInParty" xml:space="preserve"><value>{0} 已在队伍中。</value></data>
+  <data name="PlayerKillCountMustBePositive" xml:space="preserve"><value>PK 数必须大于 0。</value></data>
+  <data name="PlayerKillLevelRangeError" xml:space="preserve"><value>PK 等级必须在 {0} 到 {1} 之间。</value></data>
+  <data name="PlayerKillStateChangeResult" xml:space="preserve"><value>[{0}] {1} 的状态已变为 {2}，击杀数 {3}，持续 {4} 分钟</value></data>
+  <data name="PlayerNamesDontMatch" xml:space="preserve"><value>玩家名不匹配。{0} &lt;&gt; {1}</value></data>
+  <data name="PlayerShopCloseToChangePrices" xml:space="preserve"><value>请关闭商店后再修改价格。</value></data>
+  <data name="PlayerShopCoinsPaid" xml:space="preserve"><value>你支付了 {0} {1}。</value></data>
+  <data name="PlayerShopCoinsReceived" xml:space="preserve"><value>你店铺售出物品，收到 {0} {1}。</value></data>
+  <data name="PlayerShopCurrencyNotAllowed" xml:space="preserve"><value>个人商店不允许用 {0} 定价。</value></data>
+  <data name="PlayerShopIsEmpty" xml:space="preserve"><value>你的商店是空的。</value></data>
+  <data name="PlayerShopItemPriceNotPayableExactly" xml:space="preserve"><value>你的物品无法正好支付 {0} {1}。捆绑物品不可拆开，且不找零。</value></data>
+  <data name="PlayerShopNotEnoughCurrency" xml:space="preserve"><value>购买此物品需要 {0} {1}。</value></data>
+  <data name="PlayerShopPriceCommandUsage" xml:space="preserve"><value>用法：{0} [位置 1-32] [数量] [货币]。不带参数时列出你商店的价格。</value></data>
+  <data name="PlayerShopPriceItemNotFound" xml:space="preserve"><value>你的商店第 {0} 个位置上没有物品。</value></data>
+  <data name="PlayerShopPriceLevelTooLow" xml:space="preserve"><value>你的角色等级太低，无法在个人商店出售物品。</value></data>
+  <data name="PlayerShopPriceListEntry" xml:space="preserve"><value>#{0} {1} - {2} {3}</value></data>
+  <data name="PlayerShopPriceListEntryWithoutPrice" xml:space="preserve"><value>#{0} {1} - 未定价</value></data>
+  <data name="PlayerShopPriceRemoved" xml:space="preserve"><value>第 {0} 个位置物品的价格已取消。</value></data>
+  <data name="PlayerShopPriceSet" xml:space="preserve"><value>第 {0} 个位置物品的价格现已设为 {1} {2}。</value></data>
+  <data name="PlayerShopPriceTooHigh" xml:space="preserve"><value>价格最高为 {0} {1}。</value></data>
+  <data name="PlayerShopUnknownCurrency" xml:space="preserve"><value>未知货币 '{0}'。可用：{1}。</value></data>
+  <data name="PlayerStoreNotOpen" xml:space="preserve"><value>玩家商店未开启。</value></data>
+  <data name="RaklionBattleFailed" xml:space="preserve"><value>与塞鲁潘的战斗失败了。孵化场大门将在 {0} 后开启。</value></data>
+  <data name="RaklionDurationHoursMinutes" xml:space="preserve"><value>{0} 小时 {1} 分钟</value></data>
+  <data name="RaklionDurationMinutes" xml:space="preserve"><value>{0} 分钟</value></data>
+  <data name="RaklionHatcheryClosed" xml:space="preserve"><value>孵化场大门已关闭。</value></data>
+  <data name="RaklionHatcheryIsClosed" xml:space="preserve"><value>孵化场大门已关闭，无法进入。</value></data>
+  <data name="RaklionHatcheryOpened" xml:space="preserve"><value>孵化场大门已开启。</value></data>
+  <data name="RaklionHatcheryOpensIn" xml:space="preserve"><value>孵化场大门将在 {0} 后开启。</value></data>
+  <data name="RaklionSelupanAppeared" xml:space="preserve"><value>塞鲁潘出现了。孵化场大门将在 {0} 分钟后关闭。</value></data>
+  <data name="RaklionSelupanDefeated" xml:space="preserve"><value>{0} 击败了塞鲁潘！孵化场大门将在 {1} 后开启。</value></data>
+  <data name="RequestedLanguageNotFound" xml:space="preserve"><value>未找到请求的语言 '{0}'。</value></data>
+  <data name="RequestedPlayerForParty" xml:space="preserve"><value>已向 {0} 发出组队请求。</value></data>
+  <data name="RequiredArgumentNotUsed" xml:space="preserve"><value>未使用必需参数 {0}。</value></data>
+  <data name="RequiredLevelForReset" xml:space="preserve"><value>转生所需等级为 {0}。</value></data>
+  <data name="RequiredLevelForStatReset" xml:space="preserve"><value>洗点所需等级为 {0}。</value></data>
+  <data name="ResetNotConfigured" xml:space="preserve"><value>未配置转生。</value></data>
+  <data name="ResetNotEnabled" xml:space="preserve"><value>未启用转生。</value></data>
+  <data name="ResetSystemInactive" xml:space="preserve"><value>本服务器未启用转生系统。</value></data>
+  <data name="ResetsInfo" xml:space="preserve"><value>'{0}' 的转生次数：{1}。</value></data>
+  <data name="SelectedItemIsNotStackedJewel" xml:space="preserve"><value>所选物品不是叠加的宝石。</value></data>
+  <data name="SelfDefenseDiminishesFormat" xml:space="preserve"><value>{0} 对 {1} 的自卫状态正在消退。</value></data>
+  <data name="SelfDefenseInitiatedFormat" xml:space="preserve"><value>由于 {0} 攻击了 {1}，触发了自卫状态！</value></data>
+  <data name="SellerInventoryFull" xml:space="preserve"><value>卖家的背包已满。</value></data>
+  <data name="SetLevelResult" xml:space="preserve"><value>等级已设为 {0}。</value></data>
+  <data name="SetLevelUpPointsResult" xml:space="preserve"><value>升级点数已设为 {0}。</value></data>
+  <data name="SetMasterLevelResult" xml:space="preserve"><value>大师等级已设为 {0}。</value></data>
+  <data name="SetMasterLevelUpPointsResult" xml:space="preserve"><value>大师升级点数已设为 {0}。</value></data>
+  <data name="SetMoneyResult" xml:space="preserve"><value>金币已设为 {0}。</value></data>
+  <data name="SetResetsResult" xml:space="preserve"><value>转生次数已设为 {0}。</value></data>
+  <data name="SetStatResult" xml:space="preserve"><value>{2} 的 {0} 已设为 {1}。</value></data>
+  <data name="ShopCurrencyGoblinPoints" xml:space="preserve"><value>哥布林点数</value></data>
+  <data name="ShopCurrencyWCoinC" xml:space="preserve"><value>WCoin (C)</value></data>
+  <data name="ShopCurrencyWCoinP" xml:space="preserve"><value>WCoin (P)</value></data>
+  <data name="ShopCurrencyZen" xml:space="preserve"><value>金币</value></data>
+  <data name="SkipWaitAnnouncedFormat" xml:space="preserve"><value>{0} 跳过了等待时间。活动继续！</value></data>
+  <data name="SkipWaitNotInMiniGame" xml:space="preserve"><value>你必须在活动小游戏内才能跳过等待时间。</value></data>
+  <data name="SkipWaitNothingToSkip" xml:space="preserve"><value>当前没有可跳过的等待时间，活动已在运行。</value></data>
+  <data name="SkipWaitRequested" xml:space="preserve"><value>当前等待时间已被跳过。</value></data>
+  <data name="SpeedHackWarning" xml:space="preserve"><value>警告：检测到异常行为（速度检查）。多次违规将导致账号受限。</value></data>
+  <data name="StackedJewelNotFound" xml:space="preserve"><value>未找到叠加宝石。</value></data>
+  <data name="StatPointInfo" xml:space="preserve"><value>'{0}' 的属性：{1}。</value></data>
+  <data name="StatResetChatCommandDisabled" xml:space="preserve"><value>/resetstats 命令已被禁用。</value></data>
+  <data name="StatResetNotConfigured" xml:space="preserve"><value>未配置洗点。</value></data>
+  <data name="StatResetNotEnabled" xml:space="preserve"><value>未启用洗点。</value></data>
+  <data name="StatsResetSuccessfully" xml:space="preserve"><value>你的属性已重置，现有 {0} 点可用升级点数。</value></data>
+  <data name="SummonPartyCanceled" xml:space="preserve"><value>召唤已取消。</value></data>
+  <data name="SummonPartyCountdownFormat" xml:space="preserve"><value>召唤将在 {0} 秒后开始……</value></data>
+  <data name="TalkingNotImplementedFormat" xml:space="preserve"><value>与此 NPC（{0}, {1}）的对话尚未实现。</value></data>
+  <data name="TemporaryBanByGameMaster" xml:space="preserve"><value>你的账号已被游戏管理员临时封禁。</value></data>
+  <data name="TheVaultIsLocked" xml:space="preserve"><value>仓库已锁定。</value></data>
+  <data name="TradePartnerNotFound" xml:space="preserve"><value>未找到交易对象。</value></data>
+  <data name="UnbanAccountOfCharacterResult" xml:space="preserve"><value>[{0}] {1} 的账号已解封。</value></data>
+  <data name="UnbanAccountResult" xml:space="preserve"><value>[{0}] 账号 {1} 已解封。</value></data>
+  <data name="UncheckTradeAcceptButtonFirst" xml:space="preserve"><value>请先取消勾选交易确认按钮</value></data>
+  <data name="UndefinedGateNpc" xml:space="preserve"><value>未定义门 NPC。</value></data>
+  <data name="UnexpectedErrorDuringClosingTrade" xml:space="preserve"><value>关闭交易时发生意外错误。</value></data>
+  <data name="UnknownAttribute" xml:space="preserve"><value>未知属性：'{0}'。</value></data>
+  <data name="UnknownWarpIndex" xml:space="preserve"><value>未知的传送索引 {0}</value></data>
+  <data name="UsingThisItemNotImplemented" xml:space="preserve"><value>使用此物品尚未实现。</value></data>
+  <data name="WorldChatMessage" xml:space="preserve"><value>[世界] {0}: {1}</value></data>
+  <data name="WrongSecurityCode" xml:space="preserve"><value>安全码错误。</value></data>
+  <data name="YouAreChatBanned" xml:space="preserve"><value>你被禁言 {0} 分钟</value></data>
+  <data name="YouAreNotPartyMaster" xml:space="preserve"><value>你不是队长。</value></data>
+  <data name="YouCantWearThisItem" xml:space="preserve"><value>你不能穿戴此物品。</value></data>
+  <data name="YouGotKilledBy" xml:space="preserve"><value>你被 {0} 击杀了</value></data>
+  <data name="YouLackOfJewels" xml:space="preserve"><value>你的宝石不足。</value></data>
+  <data name="YourChatBanRemovedByGameMaster" xml:space="preserve"><value>你的禁言已被游戏管理员解除。</value></data>
+</root>

@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Builds MUnique.OpenMU.GameLogic's zh-CN satellite assembly.
+       The official zh-CN satellite only contains ModelResources and PlugInResources;
+       here we keep those translations and add a full zh-CN PlayerMessage table
+       (the in-game server messages). Output: zh-CN/MUnique.OpenMU.GameLogic.resources.dll -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>MUnique.OpenMU.GameLogic</AssemblyName>
+    <RootNamespace>MUnique.OpenMU.GameLogic</RootNamespace>
+    <AssemblyVersion>0.10.1.0</AssemblyVersion>
+    <FileVersion>0.10.1.0</FileVersion>
+    <Version>0.10.1</Version>
+    <Nullable>disable</Nullable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+</Project>
